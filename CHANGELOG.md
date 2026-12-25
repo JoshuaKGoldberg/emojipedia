@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.5.1](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.5.0...0.5.1) (2026-12-25)
+
+### Bug Fixes
+
+- retry temporarily failed requests to Emojipedia ([#54](https://github.com/JoshuaKGoldberg/emojipedia/issues/54)) ([01c4204](https://github.com/JoshuaKGoldberg/emojipedia/commit/01c4204e00d70334bad66f99e99a1c74e35703ee)), closes [#55](https://github.com/JoshuaKGoldberg/emojipedia/issues/55)
+
 ## [0.5.0](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.3.0...0.5.0) (2026-12-25)
 
 ### Features
