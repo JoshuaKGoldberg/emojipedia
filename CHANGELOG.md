@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.1](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.6.0...0.6.1) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency p-throttle to v8 ([#64](https://github.com/JoshuaKGoldberg/emojipedia/issues/64)) ([ef94d3b](https://github.com/JoshuaKGoldberg/emojipedia/commit/ef94d3b5b26ffd88f9d454410a9110c7ce70e8ff))
+
 ## [0.6.0](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.5.2...0.6.0) (2026-12-25)
 
 ### Features
