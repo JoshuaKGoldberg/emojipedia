@@ -15,7 +15,8 @@
         "infra",
         "maintenance",
         "projectManagement",
-        "tool"
+        "tool",
+        "bug"
       ]
     },
     {
@@ -35,5 +36,6 @@
   ],
   "projectName": "emojipedia",
   "projectOwner": "JoshuaKGoldberg",
-  "repoType": "github"
+  "repoType": "github",
+  "commitConvention": "angular"
 }
