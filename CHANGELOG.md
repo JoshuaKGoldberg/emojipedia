@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.0](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.5.2...0.6.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#67](https://github.com/JoshuaKGoldberg/emojipedia/issues/67)) ([cd446d9](https://github.com/JoshuaKGoldberg/emojipedia/commit/cd446d999540ba5760f737d4448840d66419c335)), closes [#66](https://github.com/JoshuaKGoldberg/emojipedia/issues/66), references [#64](https://github.com/JoshuaKGoldberg/emojipedia/issues/64)
+
 ## [0.5.2](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.5.1...0.5.2) (2026-12-25)
 
 ### Bug Fixes
