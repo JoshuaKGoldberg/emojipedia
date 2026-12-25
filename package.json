@@ -38,7 +38,7 @@
 		"change-case": "^5.4.3",
 		"graphql-request": "^7.0.0",
 		"p-throttle": "^8.0.0",
-		"unicode-emoji-json": "^0.4.0"
+		"unicode-emoji-json": "^0.9.0"
 	},
 	"devDependencies": {
 		"@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
