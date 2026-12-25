@@ -1,3 +1,3 @@
-import { rebuildDirectory } from "./rebuildDirectory.js";
+import { rebuildDirectory } from "./rebuildDirectory.ts";
 
-await rebuildDirectory({ directory: "lib/data" });
+await rebuildDirectory({ directory: "dist/data" });

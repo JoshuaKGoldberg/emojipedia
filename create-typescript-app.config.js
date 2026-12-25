@@ -6,20 +6,34 @@
 // Eventually these values should be inferable, making this config file unnecessary:
 //   https://github.com/JoshuaKGoldberg/bingo/issues/128
 import {
-	blockCodecov,
-	blockCTATransitions,
+	blockDevelopmentDocs,
 	blockGitHubActionsCI,
 	blockReleaseIt,
-	blockVitest,
 	createConfig,
 } from "create-typescript-app";
 
 export default createConfig({
 	refinements: {
-		addons: [
-			blockCodecov({
-				env: {
-					CODECOV_TOKEN: "${{ secrets.CODECOV_TOKEN }}",
+		extensions: [
+			blockDevelopmentDocs({
+				sections: {
+					Building: {
+						innerSections: [
+							{
+								contents: `The \`dist/data\` directory, including \`dist/data/index.mjs\` and its sibling \`*.json\` files, is populated by the script at \`src/buildData.ts\`.
+Run it after \`pnpm build\` to use this repository's \`rebuildDirectory\` API with:
+
+\`\`\`shell
+pnpm build:data
+\`\`\`
+
+Each emoji will be turned into a \`dist/data/*.json\` with its slug as the name.
+For example, 💖 is stored in \`dist/data/sparkling-heart.json\`.
+`,
+								heading: "Building Data",
+							},
+						],
+					},
 				},
 			}),
 			blockGitHubActionsCI({
@@ -28,7 +42,7 @@ export default createConfig({
 						name: "Build Data",
 						steps: [
 							{ run: "pnpm build:data" },
-							{ run: "node ./lib/data/index.mjs" },
+							{ run: "node ./dist/data/index.mjs" },
 						],
 					},
 				],
@@ -41,14 +55,6 @@ export default createConfig({
 					},
 				],
 			}),
-			blockVitest({
-				coverage: {
-					exclude: ["lib"],
-				},
-			}),
 		],
-		blocks: {
-			add: [blockCTATransitions],
-		},
 	},
 });

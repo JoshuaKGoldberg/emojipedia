@@ -1,10 +1,10 @@
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
 
-import { formatExportLine } from "./formatExportLine.js";
-import { getEmojis } from "./getEmojis.js";
-import { EmojiV1TechnicalInformation } from "./types.js";
-import { unicodeEmoji } from "./unicodeEmoji.js";
+import { formatExportLine } from "./formatExportLine.ts";
+import { getEmojis } from "./getEmojis.ts";
+import { EmojiV1TechnicalInformation } from "./types.ts";
+import { unicodeEmoji } from "./unicodeEmoji.ts";
 
 export interface RebuildSettings {
 	directory: string;

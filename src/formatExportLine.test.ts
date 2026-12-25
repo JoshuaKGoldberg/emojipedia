@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { formatExportLine } from "./formatExportLine.js";
+import { formatExportLine } from "./formatExportLine.ts";
 
-describe("formatExportLine", () => {
+describe(formatExportLine, () => {
 	it("uses the CLDR name when it's valid", () => {
 		const actual = formatExportLine({
 			currentCldrName: "Man in Suit",

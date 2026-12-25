@@ -1,10 +1,10 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { rebuildDirectory } from "./rebuildDirectory.js";
+import { rebuildDirectory } from "./rebuildDirectory.ts";
 
 const mockGetEmojis = vi.fn();
 
-vi.mock("./getEmojis.js", () => ({
+vi.mock("./getEmojis.ts", () => ({
 	get getEmojis() {
 		return mockGetEmojis;
 	},
@@ -24,7 +24,7 @@ vi.mock("node:fs/promises", () => ({
 	},
 }));
 
-describe("rebuildDirectory", () => {
+describe(rebuildDirectory, () => {
 	it("throws an error when an emoji cannot be found", async () => {
 		const error = new Error("Oh no!");
 		mockGetEmojis.mockImplementation(function* () {
@@ -35,12 +35,12 @@ describe("rebuildDirectory", () => {
 			});
 		});
 
-		await expect(async () => {
-			await rebuildDirectory({ directory: "test" });
-		}).rejects.toMatchObject({
-			cause: error,
-			message: "Could not retrieve slug from Emojipedia: some-slug",
-		});
+		await expect(rebuildDirectory({ directory: "test" })).rejects.toMatchObject(
+			{
+				cause: error,
+				message: "Could not retrieve slug from Emojipedia: some-slug",
+			},
+		);
 	});
 
 	it("writes data to disk when an emoji is found", async () => {

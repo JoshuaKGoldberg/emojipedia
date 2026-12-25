@@ -1,7 +1,7 @@
 import { gql, request } from "graphql-request";
 
-import { getEmojipediaSlug } from "./getEmojipediaSlug.js";
-import { EmojiV1TechnicalInformation } from "./types.js";
+import { getEmojipediaSlug } from "./getEmojipediaSlug.ts";
+import { EmojiV1TechnicalInformation } from "./types.ts";
 
 export type RetrievedEmoji = RetrievedEmojiMissing | RetrievedEmojiSuccess;
 
