@@ -16,6 +16,7 @@ const knownAliases = new Map([
 	["flag-cocos-islands", "flag-cocos-keeling-islands"],
 	["flag-cote-d-ivoire", "flag-cote-divoire"],
 	["flag-myanmar", "flag-myanmar-burma"],
+	["flag-turkiye", "flag-turkey"],
 	["flag-u-s-outlying-islands", "flag-us-outlying-islands"],
 	["flag-u-s-virgin-islands", "flag-us-virgin-islands"],
 	["four-o-clock", "four-oclock"],
@@ -39,6 +40,7 @@ const knownAliases = new Map([
 	["one-o-clock", "one-oclock"],
 	["orange-circle", "large-orange-circle"],
 	["orange-square", "large-orange-square"],
+	["phoenix", "phoenix-bird"],
 	["purple-circle", "large-purple-circle"],
 	["purple-square", "large-purple-square"],
 	["red-circle", "large-red-circle"],
@@ -65,5 +67,10 @@ const knownAliases = new Map([
 /* spell-checker: enable */
 
 export function getEmojipediaSlug(unicodeSlug: string) {
+	// Emojipedia uses underscores only for the slugs of emojis that face right
+	if (unicodeSlug.endsWith("-facing-right")) {
+		return unicodeSlug.replaceAll("-", "_");
+	}
+
 	return knownAliases.get(unicodeSlug) ?? unicodeSlug;
 }
