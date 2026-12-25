@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { getEmoji } from "./getEmoji.js";
+import { getEmoji } from "./getEmoji.ts";
 
 const mockRequest = vi.fn();
 
@@ -13,7 +13,7 @@ vi.mock("graphql-request", () => ({
 
 const slug = "some-emoji";
 
-describe("getEmoji", () => {
+describe(getEmoji, () => {
 	it("returns a found object when request returns emoji technical information", async () => {
 		mockRequest.mockResolvedValueOnce({ emoji_v1: { title: "Some Emoji" } });
 

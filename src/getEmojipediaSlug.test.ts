@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { getEmojipediaSlug } from "./getEmojipediaSlug.js";
+import { getEmojipediaSlug } from "./getEmojipediaSlug.ts";
 
-describe("getEmojipediaSlug", () => {
+describe(getEmojipediaSlug, () => {
 	it("returns the alias when the slug has an alias", () => {
 		const slug = "ginger-root";
 

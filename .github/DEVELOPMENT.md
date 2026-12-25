@@ -3,7 +3,7 @@
 After [forking the repo from GitHub](https://help.github.com/articles/fork-a-repo) and [installing pnpm](https://pnpm.io/installation):
 
 ```shell
-git clone https://github.com/<your-name-here>/emojipedia
+git clone https://github.com/(your-name-here)/emojipedia
 cd emojipedia
 pnpm install
 ```
@@ -13,13 +13,13 @@ pnpm install
 
 ## Building
 
-Run [**tsup**](https://tsup.egoist.dev) locally to build source files from `src/` into output files in `lib/`:
+Run [**tsdown**](https://tsdown.dev) locally to build source files from `src/` into output files in `dist/`:
 
 ```shell
 pnpm build
 ```
 
-Add `--watch` to run the builder in a watch mode that continuously cleans and recreates `lib/` as you save files:
+Add `--watch` to run the builder in a watch mode that continuously cleans and recreates `dist/` as you save files:
 
 ```shell
 pnpm build --watch
@@ -27,15 +27,15 @@ pnpm build --watch
 
 ### Building Data
 
-The `lib/data` directory, including `lib/data/index.mjs` and its sibling `*.json` files, is populated by the script at `src/buildData.ts`.
-Run it to use this repository's `rebuildDirectory` API with:
+The `dist/data` directory, including `dist/data/index.mjs` and its sibling `*.json` files, is populated by the script at `src/buildData.ts`.
+Run it after `pnpm build` to use this repository's `rebuildDirectory` API with:
 
 ```shell
 pnpm build:data
 ```
 
-Each emoji will be turned into a `lib/data/*.json` with its slug as the name.
-For example, 💖 is stored in `lib/data/sparkling-heart.json`.
+Each emoji will be turned into a `dist/data/*.json` with its slug as the name.
+For example, 💖 is stored in `dist/data/sparkling-heart.json`.
 
 ## Formatting
 
@@ -53,10 +53,9 @@ pnpm format --write
 This package includes several forms of linting to enforce consistent code quality and styling.
 Each should be shown in VS Code, and can be run manually on the command-line:
 
-- `pnpm lint` ([ESLint](https://eslint.org) with [typescript-eslint](https://typescript-eslint.io)): Lints JavaScript and TypeScript source files
+- `pnpm lint` ([ESLint](https://eslint.org) with [typescript-eslint](https://typescript-eslint.io)): Lints source files, including JavaScript, Markdown, and TypeScript
 - `pnpm lint:knip` ([knip](https://github.com/webpro/knip)): Detects unused files, dependencies, and code exports
-- `pnpm lint:md` ([Markdownlint](https://github.com/DavidAnson/markdownlint): Checks Markdown source files
-- `pnpm lint:packages` ([pnpm dedupe --check](https://pnpm.io/cli/dedupe)): Checks for unnecessarily duplicated packages in the `pnpm-lock.yml` file
+- `pnpm lint:knip:strict` ([knip](https://knip.dev/features/production-mode#strict-mode)): Detects unused files, dependencies, and code exports in production code, not counting usage from tests, and dependencies listed in the wrong `package.json` field
 - `pnpm lint:spelling` ([cspell](https://cspell.org)): Spell checks across all source files
 
 Read the individual documentation for each linter to understand how it can be configured and used best.
@@ -67,7 +66,7 @@ For example, ESLint can be run with `--fix` to auto-fix some lint rule complaint
 pnpm run lint --fix
 ```
 
-Note that you'll likely need to run `pnpm build` before `pnpm lint` so that lint rules which check the file system can pick up on any built files.
+Note that you'll need to run `pnpm build` before `pnpm lint` so that lint rules which check the file system can pick up on any built files.
 
 ## Testing
 

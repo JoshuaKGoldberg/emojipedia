@@ -1,6 +1,6 @@
 import * as changeCase from "change-case";
 
-import { EmojiV1TechnicalInformation } from "./types.js";
+import { EmojiV1TechnicalInformation } from "./types.ts";
 
 export function formatExportLine({
 	currentCldrName,

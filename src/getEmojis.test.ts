@@ -1,16 +1,16 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { getEmojis } from "./getEmojis.js";
+import { getEmojis } from "./getEmojis.ts";
 
 const mockRetrieveEmoji = vi.fn();
 
-vi.mock("./getEmoji.js", () => ({
+vi.mock("./getEmoji.ts", () => ({
 	get getEmoji() {
 		return mockRetrieveEmoji;
 	},
 }));
 
-describe("getEmojis", () => {
+describe(getEmojis, () => {
 	it("retrieves emoji data for the provided slugs", async () => {
 		mockRetrieveEmoji.mockImplementation((slug: string) => ({
 			happy: true,

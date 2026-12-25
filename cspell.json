@@ -1,23 +1,34 @@
 {
-	"dictionaries": ["typescript"],
+	"dictionaries": ["npm", "node", "typescript"],
 	"ignorePaths": [
-		".github",
+		".all-contributorsrc",
+		"/_tmp_*",
 		"CHANGELOG.md",
 		"coverage",
-		"lib",
+		"dist",
 		"node_modules",
 		"pnpm-lock.yaml"
 	],
 	"words": [
 		"Cldr",
+		"JoshuaKGoldberg",
+		"MatteoGabriele",
+		"Shortcode",
+		"agentscan",
+		"apexskier",
+		"automerge",
 		"emojipedia",
 		"keycap",
 		"knip",
 		"lcov",
+		"mshick",
+		"octoguide",
 		"packagejson",
-		"Shortcode",
+		"peakoss",
 		"shortcodes",
+		"stefanzweifel",
 		"tseslint",
-		"tsup"
+		"zizmor",
+		"zizmorcore"
 	]
 }
