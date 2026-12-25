@@ -36,6 +36,5 @@
   ],
   "projectName": "emojipedia",
   "projectOwner": "JoshuaKGoldberg",
-  "repoType": "github",
-  "commitConvention": "angular"
+  "repoType": "github"
 }
