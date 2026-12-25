@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.5.2](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.5.1...0.5.2) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency graphql-request to v7 ([#63](https://github.com/JoshuaKGoldberg/emojipedia/issues/63)) ([9aea23c](https://github.com/JoshuaKGoldberg/emojipedia/commit/9aea23cd6cb19c2d16683986fe03a847ea35cb07)), references [#8203](https://github.com/JoshuaKGoldberg/emojipedia/issues/8203)
+
 ## [0.5.1](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.5.0...0.5.1) (2026-12-25)
 
 ### Bug Fixes
