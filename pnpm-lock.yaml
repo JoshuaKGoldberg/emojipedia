@@ -192,8 +192,8 @@ importers:
         specifier: ^7.0.0
         version: 7.4.0(graphql@16.15.0)
       p-throttle:
-        specifier: ^6.1.0
-        version: 6.2.0
+        specifier: ^8.0.0
+        version: 8.1.1
       unicode-emoji-json:
         specifier: ^0.4.0
         version: 0.4.0
@@ -3559,9 +3559,9 @@ packages:
     resolution: {integrity: sha512-pwkZBFsy3HUZPeQjWLqYeSxW7tZS+3sCitdRIaEgnib19IJOsZIlNfsKr7yHr9pYpJQTbTkzboRLvngjgjv7ag==}
     engines: {node: '>=18'}
 
-  p-throttle@6.2.0:
-    resolution: {integrity: sha512-NCKkOVj6PZa6NiTmfvGilDdf6vO1rFCD3KDnkHko8dTOtkpk4cSR/VTAhhLMG9aiQ7/A9HYgEDNmxzf6hxzR3g==}
-    engines: {node: '>=18'}
+  p-throttle@8.1.1:
+    resolution: {integrity: sha512-xxWFBUyvbrQ10XC3VAr0SoXoOCKXqCX/yvbFIkBE98upphHFwjIKR6AId13ZH3jngFfF6yK43QTOtrngYAmFMA==}
+    engines: {node: '>=20'}
 
   pac-proxy-agent@9.1.1:
     resolution: {integrity: sha512-P30j9cFU4vcu9TKjSVAwdzb+tY8ktfAwsVvxFSXmsoe09I4yZV52JAO8Z/Fptpi9VWxFTluDgqzGfgvYJlTzjg==}
@@ -7784,7 +7784,7 @@ snapshots:
 
   p-map@7.1.2: {}
 
-  p-throttle@6.2.0: {}
+  p-throttle@8.1.1: {}
 
   pac-proxy-agent@9.1.1:
     dependencies:
