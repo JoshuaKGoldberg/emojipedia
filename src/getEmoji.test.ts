@@ -11,6 +11,10 @@ vi.mock("graphql-request", () => ({
 	},
 }));
 
+vi.mock("./retryRequest.ts", () => ({
+	retryRequest: (makeRequest: () => Promise<unknown>) => makeRequest(),
+}));
+
 const slug = "some-emoji";
 
 describe(getEmoji, () => {
