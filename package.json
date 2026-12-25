@@ -79,7 +79,7 @@
 	},
 	"packageManager": "pnpm@12.30.0",
 	"engines": {
-		"node": ">=18"
+		"node": ">=22.22.2"
 	},
 	"publishConfig": {
 		"provenance": true
