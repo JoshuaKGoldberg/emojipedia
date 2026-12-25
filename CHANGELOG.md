@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.5.0](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.3.0...0.5.0) (2026-12-25)
+
+### Features
+
+- switch from import assertions (`assert`) to import attributes (`with`) ([#25](https://github.com/JoshuaKGoldberg/emojipedia/issues/25)) ([a2276eb](https://github.com/JoshuaKGoldberg/emojipedia/commit/a2276ebfdd56237d04078c4209814c5e6ad516c5)), closes [#20](https://github.com/JoshuaKGoldberg/emojipedia/issues/20)
+
+### Bug Fixes
+
+- bump to create-typescript-app@2.94.0 ([#45](https://github.com/JoshuaKGoldberg/emojipedia/issues/45)) ([a6aaf48](https://github.com/JoshuaKGoldberg/emojipedia/commit/a6aaf48253713225ff7be8681a9157a22eac81cc)), closes [#44](https://github.com/JoshuaKGoldberg/emojipedia/issues/44)
+- name the emoji_v1 GraphQL operation so build:data works again ([#48](https://github.com/JoshuaKGoldberg/emojipedia/issues/48)) ([3709c2a](https://github.com/JoshuaKGoldberg/emojipedia/commit/3709c2a3b21d29dc04c8df5be24f73cf44e64342)), closes [#46](https://github.com/JoshuaKGoldberg/emojipedia/issues/46)
+
 ## [0.4.0](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.3.0...a2276ebfdd56237d04078c4209814c5e6ad516c5) (2024-10-15)
 
 ### Features
