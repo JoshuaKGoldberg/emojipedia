@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.2](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.6.1...0.6.2) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency unicode-emoji-json to ^0.9.0 ([#58](https://github.com/JoshuaKGoldberg/emojipedia/issues/58)) ([3bad645](https://github.com/JoshuaKGoldberg/emojipedia/commit/3bad645124871b480ddcda0d72d37dbd3a2ede4d))
+
 ## [0.6.1](https://github.com/JoshuaKGoldberg/emojipedia/compare/0.6.0...0.6.1) (2026-12-25)
 
 ### Bug Fixes

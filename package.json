@@ -1,6 +1,6 @@
 {
 	"name": "emojipedia",
-	"version": "0.6.1",
+	"version": "0.6.2",
 	"description": "Unofficial static export of technical information from Emojipedia. 📙",
 	"repository": {
 		"type": "git",
