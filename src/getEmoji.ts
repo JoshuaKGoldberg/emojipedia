@@ -1,6 +1,7 @@
 import { gql, request } from "graphql-request";
 
 import { getEmojipediaSlug } from "./getEmojipediaSlug.ts";
+import { retryRequest } from "./retryRequest.ts";
 import { EmojiV1TechnicalInformation } from "./types.ts";
 
 export type RetrievedEmoji = RetrievedEmojiMissing | RetrievedEmojiSuccess;
@@ -28,7 +29,7 @@ export async function getEmoji(slug: string): Promise<RetrievedEmoji> {
 		const emojipediaSlug = getEmojipediaSlug(slug);
 		return {
 			found: true,
-			info: await getTechnicalInformation(emojipediaSlug),
+			info: await retryRequest(() => getTechnicalInformation(emojipediaSlug)),
 			slug: emojipediaSlug,
 		};
 	} catch (error) {
