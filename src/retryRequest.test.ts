@@ -12,7 +12,7 @@ vi.mock("node:timers/promises", () => ({
 }));
 
 const createClientError = (status: number) =>
-	new ClientError({ status }, { query: "" });
+	new ClientError({ body: "", headers: new Headers(), status }, { query: "" });
 
 describe(retryRequest, () => {
 	it("doesn't retry when the first request succeeds", async () => {
